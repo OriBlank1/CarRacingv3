@@ -1,0 +1,5 @@
+gymnasium[box2d]==1.2.1
+torch
+numpy
+opencv-python
+matplotlib
